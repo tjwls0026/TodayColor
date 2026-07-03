@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0 ;
+}
+body{
+    background-color: black;
+}
+.Logo{
+    width: 50%;
+    height: 100%;
+    display: flex;   
+    position: absolute;
+    right: 0;
+    
+}
+.logo{
+    width: 75%;
+    height: 13vh;
+    border-radius: 50px;
+    box-shadow: 10px 10px 10px 4px #6e6e6e;
+}
+.colorparts1{
+    background-color: white;
+    position: absolute;
+    right: 25%;
+    top: 20%;
+}
+.colorparts2{
+    background-color: #EBEBEB;
+    position: absolute;
+    right: 25%;
+    top: 30%;
+
+}
+.colorparts3{
+    background-color: #D1D1D1;
+    position: absolute;
+    right: 25%;
+    top: 40%;
+}
+.colorparts4{
+    background-color: #7E7E7E;
+    position: absolute;
+    right: 25%;
+    top:50%;
+}
+.colorparts5{
+    background-color: #4A4A4A;
+    position: absolute;
+    right: 25%;
+    top: 60%;
+
+}
+.colorparts6{
+    background-color: #000000;
+    position: absolute;
+    right: 25%;
+    top: 70%;
+}
