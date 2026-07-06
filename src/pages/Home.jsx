@@ -1,10 +1,16 @@
-import './styles/Home.css'
+import  './styles/Home.css'
+import React, { useState} from 'react'
 
-import Logo from '../components/logo.jsx'
+import Color from './Color.jsx';
+import Logo from '../components/logo.jsx';
+import TextLogo from '../components/TextLogo.jsx';
 
 function Home() {
     return (
-        <Logo />
+        <div className='ColorLogo'>
+            <TextLogo onArrowClick={onStart}/>
+            <Logo/>
+        </div>
     )
 }
 

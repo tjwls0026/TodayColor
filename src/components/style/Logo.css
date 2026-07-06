@@ -17,19 +17,24 @@ body{
     width: 75%;
     height: 13vh;
     border-radius: 50px;
-    box-shadow: 10px 10px 10px 4px #6e6e6e;
+    box-shadow: 10px 10px 50px 4px #6e6e6e;
+    animation: slide 1s ease-in both;
+    opacity: 0;
+
 }
 .colorparts1{
     background-color: white;
     position: absolute;
     right: 25%;
     top: 20%;
+    
 }
 .colorparts2{
     background-color: #EBEBEB;
     position: absolute;
     right: 25%;
     top: 30%;
+    animation-delay: 0.1s;
 
 }
 .colorparts3{
@@ -37,18 +42,21 @@ body{
     position: absolute;
     right: 25%;
     top: 40%;
+    animation-delay: 0.2s;
 }
 .colorparts4{
     background-color: #7E7E7E;
     position: absolute;
     right: 25%;
     top:50%;
+    animation-delay: 0.3s;
 }
 .colorparts5{
     background-color: #4A4A4A;
     position: absolute;
     right: 25%;
     top: 60%;
+    animation-delay: 0.4s;
 
 }
 .colorparts6{
@@ -56,4 +64,16 @@ body{
     position: absolute;
     right: 25%;
     top: 70%;
+    animation-delay: 0.5s;
+}
+
+@keyframes slide{
+    from{
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
 }

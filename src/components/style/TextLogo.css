@@ -1,0 +1,129 @@
+.TextLogo{
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    top: 10px;
+    position: relative;
+}
+.whitetext{
+    color: white;
+}
+.text{
+    font-size: 100px;
+    font-weight: 600;
+    position: absolute;
+    animation: textslide 1s ease-in both;
+}
+#What{
+    left: 150px;
+    top: 110px;
+    
+}
+#is{
+    left: 150px;
+    top: 220px;
+    animation-delay: 0.1s;
+}
+#your{
+    font-size: 60px;
+    left: 270px;
+    top: 270px;
+    animation-delay: 0.1s;
+}
+#color{
+    margin:0;
+    padding: 0;
+    padding-bottom: 10px;
+    width: 270px;
+    height: 100px;
+    background-color: white;
+    color: black;
+    font-size: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 380px;
+    left: 150px;
+    animation-delay: 0.2s;
+}
+#for{
+    font-size: 70px;
+    top: 550px;
+    left: 150px;
+    animation-delay: 0.3s;
+}
+#today{
+    font-size: 110px;
+    font-weight: bold;
+    top: 500px;
+    left: 300px;
+    animation-delay: 0.3s;
+}
+
+/*---------.-----------------------------*/
+.square{
+    border: white 2px solid;
+    animation: textslide 1s ease-in both;
+    animation-delay: 0.3s;
+}
+.tul{
+    width: 400px;
+    height: 140px;
+    position: absolute;
+    top: 525px;
+    left: 280px;
+}
+.minisquare{
+    width: 15px;
+    height: 15px;
+}
+.smalltul1{
+    position: absolute;
+    top: 517px;
+    left: 270px;
+}
+.smalltul2{
+    position: absolute;
+    top: 517px;
+    left: 470px;
+}
+.smalltul3{
+    position: absolute;
+    top: 517px;
+    left: 675px;
+}
+.smalltul4{
+    position: absolute;
+    top: 660px;
+    left: 270px;
+}
+.smalltul5{
+    position: absolute;
+    top: 660px;
+    left: 470px;
+}
+.smalltul6{
+    position: absolute;
+    top: 660px;
+    left: 675px;
+}
+.down{
+    width: 30px;
+    height: 30px;
+    border-bottom: white 3px solid;
+    border-right: white 3px solid;
+    transform: rotate(45deg);
+    position: absolute;
+    left: 95%;
+}
+@keyframes textslide{
+    from{
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
