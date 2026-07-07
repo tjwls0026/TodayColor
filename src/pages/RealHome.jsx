@@ -1,4 +1,4 @@
-import React, {useState} from react;
+import React, {useState} from 'react';
 import Home from './Home';
 import Color from './Color'
 import './styles/RealHome.css';
@@ -11,7 +11,7 @@ export default function RealHome() {
 
     return(
         <div className='marster-box'>
-            <div className={`slidebox ${isSlide? 'go-up' :' '}`}>
+            <div className={`slidebox ${isSlide ? 'go-up' :' '}`}>
                 <div className='Home'>
                     <Home onStart={handleStart}/>
                 </div>
@@ -19,7 +19,6 @@ export default function RealHome() {
                     <Color/>
                 </div>
             </div>
-
         </div>
     )
 }

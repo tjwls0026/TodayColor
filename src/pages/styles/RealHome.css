@@ -2,7 +2,12 @@
     margin :0;
     padding: 0;
 }
-.master-box{
+html, body{
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+.marster-box{
     width: 100%;
     height: 100%;
     overflow: hidden;
@@ -15,4 +20,21 @@
     height: 200vh;
     display: flex;
     flex-direction: column;
+    transition: transform 0.8s ease-in-out;
+}
+.slidebox.go-up{
+    transform:translateY(-100vh);
+}
+.Home{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.Color{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }

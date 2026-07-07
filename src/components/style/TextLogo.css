@@ -113,9 +113,10 @@
     height: 30px;
     border-bottom: white 3px solid;
     border-right: white 3px solid;
-    transform: rotate(45deg);
+    transform: rotate(225deg);
     position: absolute;
     left: 95%;
+    bottom: 5%;
 }
 @keyframes textslide{
     from{
